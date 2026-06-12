@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+credit-risk/  # your virtualenv folder if inside project
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data — optional, keep csvs since they're small
+# data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
